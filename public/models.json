@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-09T04:41:51.946Z",
+  "generatedAt": "2026-11-16T04:47:16.536Z",
   "source": "ollama registry (registry.ollama.ai)",
   "models": [
     {
@@ -481,32 +481,6 @@
       "auto": true
     },
     {
-      "name": "Llama3 8B",
-      "tag": "llama3:8b",
-      "size": "8B",
-      "cats": [
-        "general"
-      ],
-      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
-      "good_en": "From the Ollama library (auto-added)",
-      "bytes": 4661211424,
-      "needs": 5.4,
-      "auto": true
-    },
-    {
-      "name": "Llama3 70B",
-      "tag": "llama3:70b",
-      "size": "70B",
-      "cats": [
-        "general"
-      ],
-      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
-      "good_en": "From the Ollama library (auto-added)",
-      "bytes": 39969732096,
-      "needs": 46,
-      "auto": true
-    },
-    {
       "name": "Qwen3.5 0.8B",
       "tag": "qwen3.5:0.8b",
       "size": "0.8B",
@@ -569,6 +543,32 @@
       "good_en": "From the Ollama library (auto-added)",
       "bytes": 16547399008,
       "needs": 19,
+      "auto": true
+    },
+    {
+      "name": "Llama3 8B",
+      "tag": "llama3:8b",
+      "size": "8B",
+      "cats": [
+        "general"
+      ],
+      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
+      "good_en": "From the Ollama library (auto-added)",
+      "bytes": 4661211424,
+      "needs": 5.4,
+      "auto": true
+    },
+    {
+      "name": "Llama3 70B",
+      "tag": "llama3:70b",
+      "size": "70B",
+      "cats": [
+        "general"
+      ],
+      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
+      "good_en": "From the Ollama library (auto-added)",
+      "bytes": 39969732096,
+      "needs": 46,
       "auto": true
     },
     {
@@ -663,6 +663,58 @@
       "auto": true
     },
     {
+      "name": "Codellama 7B",
+      "tag": "codellama:7b",
+      "size": "7B",
+      "cats": [
+        "coding"
+      ],
+      "good": "สายเขียนโค้ด (เพิ่มอัตโนมัติ)",
+      "good_en": "Coding model (auto-added)",
+      "bytes": 3825898144,
+      "needs": 4.5,
+      "auto": true
+    },
+    {
+      "name": "Codellama 13B",
+      "tag": "codellama:13b",
+      "size": "13B",
+      "cats": [
+        "coding"
+      ],
+      "good": "สายเขียนโค้ด (เพิ่มอัตโนมัติ)",
+      "good_en": "Coding model (auto-added)",
+      "bytes": 7365948416,
+      "needs": 8.5,
+      "auto": true
+    },
+    {
+      "name": "Codellama 34B",
+      "tag": "codellama:34b",
+      "size": "34B",
+      "cats": [
+        "coding"
+      ],
+      "good": "สายเขียนโค้ด (เพิ่มอัตโนมัติ)",
+      "good_en": "Coding model (auto-added)",
+      "bytes": 19052048512,
+      "needs": 21.9,
+      "auto": true
+    },
+    {
+      "name": "Codellama 70B",
+      "tag": "codellama:70b",
+      "size": "70B",
+      "cats": [
+        "coding"
+      ],
+      "good": "สายเขียนโค้ด (เพิ่มอัตโนมัติ)",
+      "good_en": "Coding model (auto-added)",
+      "bytes": 38872431040,
+      "needs": 44.7,
+      "auto": true
+    },
+    {
       "name": "Qwen 0.5B",
       "tag": "qwen:0.5b",
       "size": "0.5B",
@@ -728,55 +780,42 @@
       "auto": true
     },
     {
-      "name": "Codellama 7B",
-      "tag": "codellama:7b",
-      "size": "7B",
+      "name": "Qwen3.6 27B",
+      "tag": "qwen3.6:27b",
+      "size": "27B",
       "cats": [
-        "coding"
+        "general"
       ],
-      "good": "สายเขียนโค้ด (เพิ่มอัตโนมัติ)",
-      "good_en": "Coding model (auto-added)",
-      "bytes": 3825898144,
-      "needs": 4.5,
+      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
+      "good_en": "From the Ollama library (auto-added)",
+      "bytes": 16837919680,
+      "needs": 19.4,
       "auto": true
     },
     {
-      "name": "Codellama 13B",
-      "tag": "codellama:13b",
-      "size": "13B",
+      "name": "Qwen3.6 35B",
+      "tag": "qwen3.6:35b",
+      "size": "35B",
       "cats": [
-        "coding"
+        "general"
       ],
-      "good": "สายเขียนโค้ด (เพิ่มอัตโนมัติ)",
-      "good_en": "Coding model (auto-added)",
-      "bytes": 7365948416,
-      "needs": 8.5,
+      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
+      "good_en": "From the Ollama library (auto-added)",
+      "bytes": 21718480960,
+      "needs": 25,
       "auto": true
     },
     {
-      "name": "Codellama 34B",
-      "tag": "codellama:34b",
-      "size": "34B",
+      "name": "Qwen3.6 35B MoE",
+      "tag": "qwen3.6:35b-a3b",
+      "size": "35B MoE",
       "cats": [
-        "coding"
+        "general"
       ],
-      "good": "สายเขียนโค้ด (เพิ่มอัตโนมัติ)",
-      "good_en": "Coding model (auto-added)",
-      "bytes": 19052048512,
-      "needs": 21.9,
-      "auto": true
-    },
-    {
-      "name": "Codellama 70B",
-      "tag": "codellama:70b",
-      "size": "70B",
-      "cats": [
-        "coding"
-      ],
-      "good": "สายเขียนโค้ด (เพิ่มอัตโนมัติ)",
-      "good_en": "Coding model (auto-added)",
-      "bytes": 38872431040,
-      "needs": 44.7,
+      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
+      "good_en": "From the Ollama library (auto-added)",
+      "bytes": 21718480960,
+      "needs": 25,
       "auto": true
     },
     {
@@ -816,45 +855,6 @@
       "good_en": "From the Ollama library (auto-added)",
       "bytes": 38873223392,
       "needs": 44.7,
-      "auto": true
-    },
-    {
-      "name": "Qwen3.6 27B",
-      "tag": "qwen3.6:27b",
-      "size": "27B",
-      "cats": [
-        "general"
-      ],
-      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
-      "good_en": "From the Ollama library (auto-added)",
-      "bytes": 16837919680,
-      "needs": 19.4,
-      "auto": true
-    },
-    {
-      "name": "Qwen3.6 35B",
-      "tag": "qwen3.6:35b",
-      "size": "35B",
-      "cats": [
-        "general"
-      ],
-      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
-      "good_en": "From the Ollama library (auto-added)",
-      "bytes": 21718480960,
-      "needs": 25,
-      "auto": true
-    },
-    {
-      "name": "Qwen3.6 35B MoE",
-      "tag": "qwen3.6:35b-a3b",
-      "size": "35B MoE",
-      "cats": [
-        "general"
-      ],
-      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
-      "good_en": "From the Ollama library (auto-added)",
-      "bytes": 21718480960,
-      "needs": 25,
       "auto": true
     },
     {
