@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T05:48:25.306Z",
+  "generatedAt": "2026-11-30T06:13:31.911Z",
   "source": "ollama registry (registry.ollama.ai)",
   "models": [
     {
@@ -819,6 +819,19 @@
       "auto": true
     },
     {
+      "name": "Qwen3.8 27B",
+      "tag": "qwen3.8:27b",
+      "size": "27B",
+      "cats": [
+        "general"
+      ],
+      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
+      "good_en": "From the Ollama library (auto-added)",
+      "bytes": 16810714464,
+      "needs": 19.3,
+      "auto": true
+    },
+    {
       "name": "Llama2 7B",
       "tag": "llama2:7b",
       "size": "7B",
@@ -881,19 +894,6 @@
       "good_en": "From the Ollama library (auto-added)",
       "bytes": 2497281600,
       "needs": 3.2,
-      "auto": true
-    },
-    {
-      "name": "Qwen3-VL 8B",
-      "tag": "qwen3-vl:8b",
-      "size": "8B",
-      "cats": [
-        "general"
-      ],
-      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
-      "good_en": "From the Ollama library (auto-added)",
-      "bytes": 5028391424,
-      "needs": 5.8,
       "auto": true
     }
   ]
