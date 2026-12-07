@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T06:13:31.911Z",
+  "generatedAt": "2026-12-07T06:16:37.782Z",
   "source": "ollama registry (registry.ollama.ai)",
   "models": [
     {
@@ -689,6 +689,19 @@
       "auto": true
     },
     {
+      "name": "Qwen3.8 27B",
+      "tag": "qwen3.8:27b",
+      "size": "27B",
+      "cats": [
+        "general"
+      ],
+      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
+      "good_en": "From the Ollama library (auto-added)",
+      "bytes": 16810714464,
+      "needs": 19.3,
+      "auto": true
+    },
+    {
       "name": "Gemma 2B",
       "tag": "gemma:2b",
       "size": "2B",
@@ -819,58 +832,6 @@
       "auto": true
     },
     {
-      "name": "Qwen3.8 27B",
-      "tag": "qwen3.8:27b",
-      "size": "27B",
-      "cats": [
-        "general"
-      ],
-      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
-      "good_en": "From the Ollama library (auto-added)",
-      "bytes": 16810714464,
-      "needs": 19.3,
-      "auto": true
-    },
-    {
-      "name": "Llama2 7B",
-      "tag": "llama2:7b",
-      "size": "7B",
-      "cats": [
-        "general"
-      ],
-      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
-      "good_en": "From the Ollama library (auto-added)",
-      "bytes": 3826781184,
-      "needs": 4.5,
-      "auto": true
-    },
-    {
-      "name": "Llama2 13B",
-      "tag": "llama2:13b",
-      "size": "13B",
-      "cats": [
-        "general"
-      ],
-      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
-      "good_en": "From the Ollama library (auto-added)",
-      "bytes": 7366808800,
-      "needs": 8.5,
-      "auto": true
-    },
-    {
-      "name": "Llama2 70B",
-      "tag": "llama2:70b",
-      "size": "70B",
-      "cats": [
-        "general"
-      ],
-      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
-      "good_en": "From the Ollama library (auto-added)",
-      "bytes": 38873223392,
-      "needs": 44.7,
-      "auto": true
-    },
-    {
       "name": "Qwen3-VL 2B",
       "tag": "qwen3-vl:2b",
       "size": "2B",
@@ -894,6 +855,45 @@
       "good_en": "From the Ollama library (auto-added)",
       "bytes": 2497281600,
       "needs": 3.2,
+      "auto": true
+    },
+    {
+      "name": "Qwen3-VL 8B",
+      "tag": "qwen3-vl:8b",
+      "size": "8B",
+      "cats": [
+        "general"
+      ],
+      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
+      "good_en": "From the Ollama library (auto-added)",
+      "bytes": 5028391424,
+      "needs": 5.8,
+      "auto": true
+    },
+    {
+      "name": "Qwen3-VL 30B",
+      "tag": "qwen3-vl:30b",
+      "size": "30B",
+      "cats": [
+        "general"
+      ],
+      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
+      "good_en": "From the Ollama library (auto-added)",
+      "bytes": 19595386752,
+      "needs": 22.5,
+      "auto": true
+    },
+    {
+      "name": "Qwen3-VL 30B MoE",
+      "tag": "qwen3-vl:30b-a3b",
+      "size": "30B MoE",
+      "cats": [
+        "general"
+      ],
+      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
+      "good_en": "From the Ollama library (auto-added)",
+      "bytes": 19595386752,
+      "needs": 22.5,
       "auto": true
     }
   ]
