@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T12:29:49.155Z",
+  "generatedAt": "2026-12-21T03:59:03.111Z",
   "source": "ollama registry (registry.ollama.ai)",
   "models": [
     {
@@ -702,32 +702,6 @@
       "auto": true
     },
     {
-      "name": "Gemma 2B",
-      "tag": "gemma:2b",
-      "size": "2B",
-      "cats": [
-        "general"
-      ],
-      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
-      "good_en": "From the Ollama library (auto-added)",
-      "bytes": 1678447520,
-      "needs": 2.4,
-      "auto": true
-    },
-    {
-      "name": "Gemma 7B",
-      "tag": "gemma:7b",
-      "size": "7B",
-      "cats": [
-        "general"
-      ],
-      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
-      "good_en": "From the Ollama library (auto-added)",
-      "bytes": 5011844064,
-      "needs": 5.8,
-      "auto": true
-    },
-    {
       "name": "Qwen 0.5B",
       "tag": "qwen:0.5b",
       "size": "0.5B",
@@ -790,6 +764,32 @@
       "good_en": "From the Ollama library (auto-added)",
       "bytes": 8179322304,
       "needs": 9.4,
+      "auto": true
+    },
+    {
+      "name": "Gemma 2B",
+      "tag": "gemma:2b",
+      "size": "2B",
+      "cats": [
+        "general"
+      ],
+      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
+      "good_en": "From the Ollama library (auto-added)",
+      "bytes": 1678447520,
+      "needs": 2.4,
+      "auto": true
+    },
+    {
+      "name": "Gemma 7B",
+      "tag": "gemma:7b",
+      "size": "7B",
+      "cats": [
+        "general"
+      ],
+      "good": "โมเดลจาก Ollama library (เพิ่มอัตโนมัติ)",
+      "good_en": "From the Ollama library (auto-added)",
+      "bytes": 5011844064,
+      "needs": 5.8,
       "auto": true
     },
     {
